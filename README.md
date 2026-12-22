@@ -14,6 +14,7 @@
 - [EV Japan Life](https://evjp.life) — A guide to life in Japan, sharing practical tips, resources, and experiences for living, working, and settling in Japan.
 - [EV Hosting](https://client.einverne.info) — A custom domain email hosting service for managing professional email addresses on your own domain.
 - [MyAltBox](https://myaltbox.com/) — A tool discovery service for finding useful apps, products, and alternatives.
+- [围炉 Games](https://games.einverne.info) — A collection of browser board games: classic strategy games, daily logic puzzles, and multiplayer mind games you can play against AI or with friends online, no sign-up required.
 - [Digital Nomad Journal](https://nomadinit.com/) — A digital nomad journal documenting remote work, travel notes, tools, and lessons from building a location-independent life.
 - [Investment Notes](https://invest.einverne.info/) — Personal investment notes covering market observations, portfolio ideas, and long-term investing lessons.
 - [Recommended Products](https://invites.einverne.info/) — A curated list of personally recommended products, services, and invite links.
